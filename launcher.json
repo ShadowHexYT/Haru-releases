@@ -3,12 +3,17 @@
   "id": "haru",
   "name": "Haru",
   "type": "app",
-  "description": "Learn Hangul through everyday Korean, songs and scenes, and explore Korea and Japan.",
   "author": "Hunter",
+  "description": "Learn Hangul through everyday Korean, songs and scenes, and explore Korea and Japan.",
   "asset": "_x64-setup.exe",
   "installArgs": [
     "/S"
   ],
   "detectName": "Haru",
-  "category": "Apps"
+  "category": "Apps",
+  "tags": [
+    "Korean",
+    "Travel"
+  ],
+  "icon": "icon.png"
 }
