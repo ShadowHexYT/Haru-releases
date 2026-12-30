@@ -2,7 +2,7 @@
 
 Haru uses the following media from Wikimedia Commons. The title of each item links to its source, including its revision history and any additional credit details. The credits are also available offline in Haru under Settings and Sources and credits. The people and institutions credited here do not endorse Haru.
 
-Photographs are supplied as JPEG thumbnails. Haru fits and crops them to the visible image area. Korean recordings are unmodified Ogg files. Haru can adjust playback speed. Each media item and any cropped or converted version retain the listed license. Haru's original practice text is displayed separately.
+Photographs are supplied as JPEG and PNG thumbnails. Haru fits and crops them to the visible image area. Korean recordings are unmodified Ogg files. Haru can adjust playback speed. Each media item and any cropped or converted version retain the listed license. Haru's original practice text is displayed separately.
 
 ## Street video excerpts and poster frames
 
@@ -16,11 +16,15 @@ Course references include the National Institute of Korean Language’s [introdu
 
 The [UNSW guide to writing Hangul](https://www.unsw.edu.au/content/dam/pdfs/unsw-canberra/research/2022-10-korean-research-initiatives/2022-10-B1Unit02.pdf#page=3) shows one stroke order for each letter. For standard spelling, see the National Institute’s [guide to dates](https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&qna_seq=303543) and [spacing rules](https://www.korean.go.kr/kornorms/regltn/popup/regltnNtfcView.do?ntfc_hist_no=1001&ntfc_no=6&regltn_code=0001).
 
+Japanese reading and conversation references include the Japan Foundation’s [Irodori study materials](https://www.irodori.jpf.go.jp/en/resources.html), [kana charts](https://www.irodori.jpf.go.jp/assets/data/Kana_all.pdf), and [Erin’s Challenge](https://www.erin.jpf.go.jp/en/section/basic/), and the University of Texas at Austin’s [counter guide](https://www.laits.utexas.edu/japanese/joshu/counters/counters_english.php). Haru links to the Foundation’s skits and provides its own practice examples.
+
+Song exercises use titles, artist names, and original language prompts. Release references include [NMIXX](https://nmixxjapan.com/s/222o/discography/WPCL-13830), [LE SSERAFIM](https://www.le-sserafim.jp/discography/vlbhmq?page=2), [IVE](https://ive-official.jp/mob/news/newsShw.php?aff=ROBO004&cd=OF10222&ima=0509&site=DIVE), [KiiiKiii](https://starship-ent.com/musician/kiiikiii), [MEOVV](https://www.universal-music.co.jp/meovv/news/2025-07-29-3/), [ILLIT](https://illit-official.jp/Discography/d44fadcfc448), [BABYMONSTER](https://yg-babymonster-official.jp/news/release/1050/), and [Hearts2Hearts](https://www.universal-music.co.jp/hearts2hearts/news/2026-03-13/). No music or lyrics are bundled. The group photos are credited below.
+
 Every field guide has its own publisher link. Song titles and drama names identify the subjects of exercises. Official videos remain on the publishers' channels.
 
 ## Software
 
-Haru bundles Plus Jakarta Sans, Lora, and Noto Sans KR under the [SIL Open Font License](https://openfontlicense.org/open-font-license-official-text/). It uses [Lucide](https://lucide.dev/license), [React](https://github.com/facebook/react/blob/main/LICENSE), [Zod](https://github.com/colinhacks/zod/blob/main/LICENSE), and [Tauri](https://github.com/tauri-apps/tauri/blob/dev/LICENSE_MIT). Software and font license texts are included in the app bundle.
+Haru bundles Plus Jakarta Sans, Lora, Noto Sans KR, and Noto Sans JP under the [SIL Open Font License](https://openfontlicense.org/open-font-license-official-text/). It uses [Lucide](https://lucide.dev/license), [React](https://github.com/facebook/react/blob/main/LICENSE), [Zod](https://github.com/colinhacks/zod/blob/main/LICENSE), and [Tauri](https://github.com/tauri-apps/tauri/blob/dev/LICENSE_MIT). Software and font license texts are included in the app bundle.
 
 ## Local speech recognition
 
@@ -157,6 +161,14 @@ For more information, please refer to <https://unlicense.org>
 |---|---|---|
 | [Akihabara Main Street open for pedestrians, Chiyoda, Tokyo, 2024 May.jpg](<https://commons.wikimedia.org/wiki/File:Akihabara_Main_Street_open_for_pedestrians,_Chiyoda,_Tokyo,_2024_May.jpg>) | Ximonic (Simo Räsänen) | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
 | [Japanese shmup arcade.jpg](<https://commons.wikimedia.org/wiki/File:Japanese_shmup_arcade.jpg>) | TarkusAB | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
+| [BabyMonster at SBS Radio on 20240428.png](<https://commons.wikimedia.org/wiki/File:BabyMonster_at_SBS_Radio_on_20240428.png>) | SBS Radio (@SBS_Radio) | [CC BY 3.0](<https://creativecommons.org/licenses/by/3.0>) |
+| [Hearts2Hearts 250515.jpg](<https://commons.wikimedia.org/wiki/File:Hearts2Hearts_250515.jpg>) | K-POPIT 케이팝잇 | [CC BY 3.0](<https://creativecommons.org/licenses/by/3.0>) |
+| [ILLIT Music Bank 20240329.jpg](<https://commons.wikimedia.org/wiki/File:ILLIT_Music_Bank_20240329.jpg>) | K-POPIT 케이팝잇 | [CC BY 3.0](<https://creativecommons.org/licenses/by/3.0>) |
+| [Ive at the 2024 Melon Music Awards.png](<https://commons.wikimedia.org/wiki/File:Ive_at_the_2024_Melon_Music_Awards.png>) | K-POPIT 케이팝잇 | [CC BY 3.0](<https://creativecommons.org/licenses/by/3.0>) |
+| [Kiiikiii 250326.jpg](<https://commons.wikimedia.org/wiki/File:Kiiikiii_250326.jpg>) | SBS Radio 에라오 | [CC BY 3.0](<https://creativecommons.org/licenses/by/3.0>) |
+| [Le Sserafim at the 2026 Golden Disc Awards.png](<https://commons.wikimedia.org/wiki/File:Le_Sserafim_at_the_2026_Golden_Disc_Awards.png>) | TV10 (@_TV10) | [CC BY 3.0](<https://creativecommons.org/licenses/by/3.0>) |
+| [241128 MEOVV at SBS Radio.jpg](<https://commons.wikimedia.org/wiki/File:241128_MEOVV_at_SBS_Radio.jpg>) | SBS Radio 에라오 | [CC BY 3.0](<https://creativecommons.org/licenses/by/3.0>) |
+| [Nmixx in 2023.jpg](<https://commons.wikimedia.org/wiki/File:Nmixx_in_2023.jpg>) | K-POPIT 케이팝잇 | [CC BY 3.0](<https://creativecommons.org/licenses/by/3.0>) |
 | [Kaminarimon, Sensōji, at night.jpg](<https://commons.wikimedia.org/wiki/File:Kaminarimon,_Sens%C5%8Dji,_at_night.jpg>) | Puchku | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0>) |
 | [Bulguksa in Autumn.jpg](<https://commons.wikimedia.org/wiki/File:Bulguksa_in_Autumn.jpg>) | Macbest1982 | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
 | [Bamboo Grove, Arashiyama, Kyoto, Japan.jpg](<https://commons.wikimedia.org/wiki/File:Bamboo_Grove,_Arashiyama,_Kyoto,_Japan.jpg>) | Basile Morin | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
