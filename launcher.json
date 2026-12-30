@@ -4,7 +4,7 @@
   "name": "Haru",
   "type": "app",
   "author": "Hunter",
-  "description": "Study Korean and Japanese in light or dark mode. Build sentences, practice with songs, speak offline, and explore both countries.",
+  "description": "Learn Korean, Japanese, Mandarin, Taiwan Mandarin, and Vietnamese. Practice with offline voices, songs, and travel guides.",
   "asset": "_x64-setup.exe",
   "installArgs": [
     "/S"
@@ -14,6 +14,9 @@
   "tags": [
     "Korean",
     "Japanese",
+    "Chinese",
+    "Taiwan",
+    "Vietnamese",
     "Travel"
   ],
   "icon": "icon.png"
