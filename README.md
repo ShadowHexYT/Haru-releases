@@ -1,40 +1,48 @@
 # Haru
 
-Haru is a Windows app for learning Hangul and exploring Korea and Japan. Start with **아이** (child), build **하루** (one day), and work toward conversations about real plans, food, and music.
+Haru teaches **Korean and Japanese** on Windows. Start with 아이 (child) or あい (love), then try a conversation at a PC café, order a drink, or find your seat at a show. Switch languages beside **Haru** to return to the last place you studied in each course.
 
 ## Install
 
 Get Haru from **Apps** in FrozenKingdom, or download the Windows x64 installer from the [latest release](https://github.com/ShadowHexYT/Haru-releases/releases/latest). Choose the file ending in `_x64-setup.exe`. Haru uses Microsoft Edge WebView2. The installer can download the runtime if it is missing.
 
-Already have Haru? Go to **Settings → About Haru → Check for updates**. The app also checks for signed updates when it starts and once an hour. The signature file and update feed are for Haru’s updater. Updating from 0.1.0 keeps your progress, cards, and saved review dates. An unfinished 0.1.0 lesson keeps its original steps. Practice it again for the new exercises.
+Already have Haru? Go to **Settings → About Haru → Check for updates**. The app also checks for signed updates at startup and once an hour. Updating from 0.1.0 or 0.2.0 keeps your lessons, cards, notes, and review dates. Existing profiles open in Korean. Choose Japanese beside Haru to begin the second course.
 
 ## A first session
 
-1. Choose **Study now**. Compare 아 and 이, say them out loud, and build the first block. No Korean keyboard is required for tile exercises.
-2. Open the layers button next to a word to see its starting consonant, vowel, and optional final consonant. Use **Letter studio** to try another combination or trace a shape with your mouse.
-3. Select **Speak Korean** from Today. Choose **First five phrases** and say hello. In **Take a role**, try **From hello to goodbye** as the guest and then switch roles.
-4. Open **Explore**, find **Your first PC bang**, and bookmark the question about nonmember access. Save the entire guide separately if you want to return to it later.
-5. Open **Review**. A finished lesson adds four examples. Choose **Again** to revisit a card in five minutes. Other ratings move it to a later day. Extra practice leaves your due dates alone.
+1. Pick a language, then choose **Study now**. In Korean, compare 아 and 이. In Japanese, tap out あ and い. Build a word using the tiles or type it yourself.
+2. Open **Letter studio** in Korean or **Kana & kanji** in Japanese. Trace a character, hear it in a word, and try it with the guide hidden.
+3. Open **Speak Korean** or **Speak Japanese**. Try **First five phrases** and say hello. In **Take a role**, play one side of a conversation, then switch parts.
+4. Open **Explore** and find a PC café in Korea or an arcade in Japan. Save the local phrase to your notebook. You can also save the entire guide for later.
+5. Open **Review**. A finished lesson adds four examples. Choose **Again** to revisit a card in five minutes. Each course keeps its own cards, bookmarks, and check scores. Your daily goal and streak count both languages.
 
-Use **Ctrl+K** to find places, songs, lessons, and phrases. Searching for ㅍㅅㅂ finds 피시방. **Alt+Left** goes back. **Features & help** has a checklist and a tour you can replay.
+Use **Ctrl+K** to find places, songs, lessons, and phrases. Searching for ㅍㅅㅂ finds 피시방. In Japanese, try かめら to find カメラ. **Alt+Left** goes back. **Features & help** has a checklist and a tour you can replay.
+
+## Learn through a song
+
+Open **Songs & clips → Songs**. Pick one of eight groups or browse all 32 titles. There are four songs each by NMIXX, LE SSERAFIM, IVE, KiiiKiii, MEOVV, ILLIT, BABYMONSTER, and Hearts2Hearts. Select a group to feature it on Today as well.
+
+For ILLIT’s **Do the Dance**, picture a cat hiding under a chair. Go from 猫 (ねこ, cat) to 黒い猫 (a black cat) and then 椅子の下に黒い猫がいます。 (There’s a black cat under the chair.) Use **Test my memory** to practice all three, try the sentence aloud, or save the set for review. Choose **Korean** on the song to see 고양이 and learn the same idea in Korean.
+
+Each song identifies the recording language. Some songs have versions in both languages. Others serve as a memory cue for a new, original example in the other language. The examples are separate from lyrics. **Find on Spotify** opens a search. **Play your copy** opens a local file.
 
 ## What you can study
 
-- **Learning path** has 128 lessons, 32 chapter checks, and 512 examples. Follow eight stages from reading your first blocks through full conversations. Choose any stage or chapter. Select a colored piece to see what it does. Missed exercises return at the end. Each check has eight questions, a best score, a listening activity, and a four-line speaking set.
-- **Letter studio** teaches 19 consonants, 21 vowels, and 27 final forms. Hear the letter’s name, find it in a word, trace it, then hide the guide. Mix groups to prioritize difficult or due letters.
-- **Numbers** covers the two counting systems and nine practical uses. Type a time such as 2:15, a price such as 12,500, or a date such as 6/15. Play the reading, select a part, try **Say it** for a private speaking turn, or take a six-question drill. Values typed here stay out of the study history.
-- **Build sentences** has 12 patterns with four examples each. Select a topic, object, or ending, say the line, then put the sentence back together. **Everyday phrases** has 15 groups, from a first greeting or a game to encouragement, traditional proverbs, and reported speech.
-- **Listening room** includes nine conversations, eight real song titles with vocabulary exercises, six guided links to official K-drama clips, and four silent location videos with timed Korean descriptions. The practice lines are original. Use the speaker for pronunciation. Record up to 20 seconds of your own voice to compare.
-- **Field journal** includes 66 guides and 16 themed routes across Korea and Japan. Each guide has things to try, a local phrase, a map search, and a reference. Photos may illustrate a neighborhood or activity. Check the source for current hours, schedules, and entry conditions.
+- **Learning path** has 128 lessons, 32 chapter checks, and 512 examples per language. Follow eight stages or start at a chapter you’re interested in. Select a colored piece to see what it does. Missed exercises return at the end. Each chapter includes a listening activity and a four-line speaking set.
+- **Writing** covers 19 Hangul consonants, 21 vowels, and 27 final forms. In Japanese, study all 46 basic hiragana and 46 basic katakana, then voiced sounds, combinations, borrowed sounds, and 100 starter kanji. Practice prioritizes difficult and due characters.
+- **Numbers** covers both Korean counting systems and 15 Japanese topics. Try a time such as 4:08, a price such as 3,800, or a date such as 4/14. Play the reading, select a part, try **Say it**, or take a six-question drill. Your typed values stay out of the study history.
+- **Build sentences** has 12 Korean patterns and 20 Japanese patterns with four examples each. Learn how particles and endings work, then put a sentence back together. **Everyday phrases** has 15 sets in each language, from greetings to proverbs and reported speech.
+- **Listening room** has nine Korean conversations, six links to official K-drama clips, and four silent location videos with timed Korean descriptions. Japanese includes ten conversations and 16 guided skits from the [Japan Foundation](https://www.erin.jpf.go.jp/en/section/basic/). Each scene has original practice lines.
+- **Explore** includes 66 guides and 16 themed routes across Korea and Japan. Each guide has things to try, a phrase, a map search, and a reference. Photos may illustrate a neighborhood or activity. Check the source for current hours, schedules, and entry conditions.
 - **Notebook** collects saved phrases, personal flashcards, and notes on places and scenes. Removing a bookmark keeps the practice history.
 
-## Speak Korean
+## Speak Korean or Japanese
 
 | Mode | What to try |
 |---|---|
 | Listen and repeat | Play the line, pause, and say it back in one breath. |
-| Read aloud | Read the Korean first, then hear the model. |
-| Recall from English | Use the English cue. Reveal the first block if you get stuck. |
+| Read aloud | Read the line first, then hear the model. |
+| Recall from English | Use the English cue. Reveal a hint if you get stuck. |
 | Take a role | Choose a conversation and your part. At a PC café, ask for two hours, then switch to the attendant. |
 
 Press **Speak** to use the microphone. A pause ends your take unless you switch that off in **Settings → Speaking practice**. You can stop manually or cancel. Takes last up to 20 seconds. Use **Play mine** to compare, try again, or send the line to **Speaking review**. You can also choose **I said it without recording**.
@@ -45,14 +53,14 @@ Haru includes the multilingual Whisper small model, about 181 MiB. Recognition r
 
 Open a local audio or video file you can play on your PC. Try MP3, WAV, WebM, or H.264 MP4. Available formats depend on your Windows codecs. Choose **Open captions** for a timed LRC, SRT, or WebVTT file up to 3 MB. A bilingual file can put the English on a second line. **Add English** pairs a second file by overlapping times.
 
-Select a line to play from its start. Adjust speed or timing, loop one line, hide the English, or practice missing Hangul blocks. Without captions, set a start and end as the file plays and write a line for that passage. Export your work to WebVTT before closing or replacing the file. Haru includes no commercial songs, song lyrics, or episodes. The publisher’s drama clips open in your browser and may vary by region.
+Select a line to play from its start. Adjust speed or timing, loop one line, hide the English, or practice missing Hangul blocks and Japanese characters. Without captions, set a start and end as the file plays and write a line for that passage. Export your work to WebVTT before closing or replacing the file. Haru includes no commercial songs, song lyrics, or episodes. Drama clips and skits open on the publishers’ websites and may vary by region.
 
 ## Pronunciation and privacy
 
 Haru includes 38 native Korean recordings. Try **Songs & clips** and **Native recordings** for short offline drills. Haru uses a bundled recording whenever a word or phrase matches. For other lines, it looks for installed Korean or Japanese voices available to WebView2. If no voice appears, add the text-to-speech voice for the language in Windows, reopen Haru, and preview it in Settings. [Microsoft’s voice guide](https://support.microsoft.com/en-us/accessibility/windows/narrator/appendix-a-supported-languages-and-voices) explains the available options. Reading exercises still work without a voice.
 
-Progress, notes, and cards are stored locally for your Windows account. Haru does not upload your media or microphone recordings. The current file and its captions stay in memory until you close or replace them or quit Haru. A voice take and any transcript are discarded when you leave the turn. **Settings** can export or restore an unencrypted JSON backup. It includes phrases saved to cards. It excludes the original media files and unsaved captions. Keep backups private.
+Progress, notes, and cards are stored locally for your Windows account. Haru does not upload your media or microphone recordings. Each language can keep one open file and its captions in memory until you close the file, replace it, or quit Haru. A voice take and any transcript are discarded when you leave the turn. **Settings** can export or restore an unencrypted JSON backup. It includes phrases saved to cards. It excludes the original media files and unsaved captions. Keep backups private.
 
-The lesson path, native recordings, street videos, and guides work offline. Update checks, maps, official clips, and external references use the internet. Opening a map sends the selected place name to Google Maps.
+The lesson path, native recordings, street videos, and guides work offline. Update checks, maps, official clips, and external references use the internet. Opening a map sends the selected place name to Google Maps. Opening Spotify sends the artist and song title for a search.
 
 See **Settings** and **Sources and credits** for searchable media credits and the [third-party notices](THIRD_PARTY.md) for licenses.
