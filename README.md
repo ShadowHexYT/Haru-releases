@@ -14,7 +14,7 @@ Haru is a Windows app for learning through conversations, songs, clips, and trav
 
 Get Haru from **Apps** in FrozenKingdom, or download the Windows x64 installer from the [latest release](https://github.com/ShadowHexYT/Haru-releases/releases/latest). Choose the file ending in `_x64-setup.exe`. Haru uses Microsoft Edge WebView2. The installer can download the runtime if it is missing.
 
-Already have Haru? Go to **Settings → About Haru → Check for updates**. The app also checks for signed updates at startup and once an hour. Updating keeps your study history, cards, notes, and review dates. In-progress lessons and checks from 0.3.1 carry over.
+Already have Haru? Go to **Settings → About Haru → Check for updates**. The app also checks for signed updates at startup and once an hour. Updating keeps your study history, cards, notes, and review dates. Lessons and checks in progress from 0.4.0 carry over. Existing review dates stay on reading cards. Other skills start as you practice them.
 
 Choose **Dark** or **Light** in **Settings → Appearance → Theme**. Haru uses that choice in all five courses, including the lesson desk and Explore. New profiles and profiles that used the old Signature theme open in Dark. Existing Dark and Light choices carry over.
 
@@ -28,13 +28,26 @@ Choose **Dark** or **Light** in **Settings → Appearance → Theme**. Haru uses
 
 Use **Ctrl+K** to find places, songs, lessons, and phrases. Searching for ㅍㅅㅂ finds 피시방. In Japanese, try かめら to find カメラ. **Alt+Left** goes back. **Features & help** has a checklist and a tour you can replay.
 
+## Pick a practice session
+
+Open **Practice → Personal practice**. If you know some of the language, take the **Placement check**. Answer two of three questions independently to move to the next stage. Haru suggests a chapter and leaves your existing scores alone. Taiwan placement covers Mandarin. The Tâi-gí introduction stays open in stage eight.
+
+- **Today’s practice** brings back mistakes and balances them with recent skills. Choose **Retry mistakes** for a shorter session. Writing feedback points to a detail to check, such as a Korean final consonant, a small Japanese kana, or a Vietnamese tone mark.
+- **Recent skill** separates reading, listening, writing, speaking, and understanding. Check your last ten attempts, lifetime totals, and how often you recalled a line on a review scheduled a week or more apart. Answers with help and self-checks are labeled separately.
+- **Weekly check** draws up to ten questions from lessons finished at least seven days ago. Compare your recorded result with the previous week. You can try again early without replacing it.
+- **Milestones** go from Foundation to Immersion. Each ends with a real-life exchange. You can type instead of speaking. A pass means you answered this set on the first try without help. These goals track practice and do not certify proficiency.
+
+**Settings → Your study plan → Reading support** lets you keep hints visible, show them on request, or let Haru fade the reading and English as a line becomes familiar.
+
 ## Check what you remember
 
 A new chapter check starts with two builds. Try **Type instead** before looking at the tiles if you want to practice writing from memory. Six multiple-choice questions follow. You get two questions from each lesson. The score counts the answers you got on the first try without hints. After a miss or an answer reveal, finish the question and try it again at the end. When a missed question points to a single card already in your deck, Haru brings it back for review within five minutes.
 
 A build checks one model sentence. Other translations can be valid. For Chinese and Taiwan, practice the script shown in the lesson. For Vietnamese, include the vowel shapes, tone marks, and spaces. Both common placements in words such as hòa and hoà are accepted. Early Japanese writing lessons ask for a specific script. Later lessons accept the kanji, the kana reading, or a combination of the two at the taught word boundaries. Put quotation marks around the speaker’s words in direct-quote exercises. You can use straight double quotes.
 
-Try applying a pattern to a new situation. Order two drinks instead of one, change the meeting time, or tell the other person where to get off the train. The next day, try the same idea in **Review → Recall the phrase** before playing the model.
+Try applying a pattern to a new situation. Order two drinks instead of one, change the meeting time, or tell the other person where to get off the train. The next day, try the same idea in **Review → Write from memory** before playing the model.
+
+A card can have a different review date for each skill. A correct early practice answer leaves the next scheduled date alone. Choose **Listen first** to hear the line with the words hidden. Play it to the end, then type what you heard or check yourself. **Extra practice without rescheduling** leaves your dates unchanged.
 
 ## Learn through a song
 
@@ -54,6 +67,12 @@ Each song identifies the recording language. Each course uses the same 32 songs 
 - **Explore** includes 162 guides and 28 themed routes across Korea, Japan, China, Taiwan, and Vietnam. Each guide has things to try, a phrase, a map search, and a reference. Photos may illustrate a neighborhood or activity. Check the source for current hours, schedules, and entry conditions.
 - **Notebook** collects saved phrases, personal flashcards, and notes on places and scenes. Removing a bookmark keeps the practice history.
 
+## Take part in a conversation
+
+Go to **Practice → Conversations**. Try a restaurant, convenience store, PC café, train station, airport, hotel, or concert. Each of the five courses has seven conversations. Pick what you want to say. Speak, type a reply, or follow a model. Listen for the detail in the response. Take a different path on your second try. Other wordings can work in real life, even if they fall outside the two models for each request.
+
+Under **Short stories**, read a three-part scene or listen with the words hidden. In **Immersion**, the questions and answer choices are in the language you’re learning. Retell the story in your own words and listen back. The stories are original practice material.
+
 ## Speaking practice
 
 | Mode | What to try |
@@ -67,6 +86,8 @@ Press **Speak** to use the microphone. A pause ends your take unless you switch 
 
 Haru includes the multilingual Whisper small model, about 181 MiB. Recognition runs on the CPU and needs AVX2, FMA, and F16C. It compares transcribed words with the example and gives a spelling hint when they differ. It can miss short sounds, names, or another valid reply. A match only tells you that the recognizer returned the expected words. Use **Play mine** to judge vowel length, pauses, pitch, and rhythm. You can confirm a valid reply with **I checked it myself**. Reading, listening, and playback remain available if transcription is unavailable.
 
+Under **Practice → Pronunciation**, work through 23 sets across the five courses. Try 달, 탈, and 딸 in Korean, an extra beat in Japanese きって, or a change in tone in Mandarin 你好. Compare the pitch traces of the example and your own voice. Each trace uses its own center pitch and timeline. Breaks indicate uncertain sound. Use them to notice a rise or fall. Haru gives no pitch or accent grade.
+
 For Taiwan Mandarin, Haru can compare speech transcripts across traditional and simplified characters. Spelling exercises still require the script being taught. For Hokkien, follow the Tâi-lô reading, play back your own voice, and check yourself. Mandarin speech recognition stays off for Hokkien.
 
 ## Bring a song or clip
@@ -75,15 +96,23 @@ Open a local audio or video file you can play on your PC. Try MP3, WAV, WebM, or
 
 Select a line to play from its start. Adjust speed or timing, loop one line, hide the English, or practice filling in missing characters or letters. Without captions, set a start and end as the file plays and write a line for that passage. Export your work to WebVTT before closing or replacing the file. Haru includes no commercial songs, song lyrics, or episodes. Drama clips and skits open on the publishers’ websites and may vary by region.
 
+For a Taiwanese Hokkien file, select **Taiwanese Hokkien** in the Taiwan player before practicing. Haru keeps that choice with new clip cards so you can use recordings and self-check.
+
+Select **Save clip card** for a caption or a marked passage up to 60 seconds long. Add the wording and meaning you want to remember. **My listening clips** replays the passage with the caption hidden, lets you repeat and record your voice, and finds words shared by saved lines from different files. Reopen the same local file when prompted. Haru saves the timing and a file fingerprint with the card. The media stays in your original file.
+
 ## Pronunciation and privacy
 
-Press **Listen**, a speaker button, or a playback control to hear a line. Opening a lesson is quiet. A matching human recording plays first. Haru includes 38 Korean recordings and 17 more for Mandarin, Taiwanese Hokkien, and Vietnamese. The five offline voices are computer-generated recordings of built-in course material. In the two Mandarin courses, the offline voice repeats an isolated character three times so you can follow its tone. Hokkien uses its own three human recordings and reading cues.
+Press **Listen**, a speaker button, or a playback control to hear a line. Opening a lesson is quiet. A matching human recording plays first. Haru includes 67 human recordings across the five courses, including 38 Korean, five Japanese, and ten Hokkien recordings. The four Mandarin tones can play together or individually from the same recording. The Vietnamese tone drills let you hear a human tone example separately from the word. The five built-in voices use computer-generated recordings of course material. The Mandarin voices repeat isolated characters three times. Hokkien uses human recordings and Tâi-lô reading cues only.
+
+**Settings → Practice sounds** lets you adjust or mute the Glass feedback for tiles, answers, retries, and completed sets. Spoken examples have separate controls.
 
 For custom cards, your own captions, or an unfamiliar number, add a local Windows voice. **Settings → Pronunciation → Add a Windows voice** opens Speech. Under **Manage voices**, choose **Add voices**, pick the language shown by Haru, and let Windows finish. **Add a language** opens Language & region for keyboards and optional language features. Select **Text-to-speech** when available. The language shortcut is also beside the lesson controls when Haru finds no local voice and under **Type instead**. Return to Haru to refresh the list. Press **Windows + Space** to change keyboards. You can choose the Windows voice or stay on **Haru · offline** for built-in examples. See [Microsoft’s voice guide](https://support.microsoft.com/en-us/accessibility/windows/narrator/appendix-a-supported-languages-and-voices) for supported voices.
 
-Progress, notes, and cards are stored locally for your Windows account. Haru does not upload your media or microphone recordings. Each language can keep one open file and its captions in memory until you close the file, replace it, or quit Haru. A voice take and any transcript are discarded when you leave the turn. **Settings** can export or restore an unencrypted JSON backup. It includes phrases saved to cards. It excludes the original media files and unsaved captions. Keep backups private.
+Progress, notes, and cards are stored locally for your Windows account. Haru does not upload your media or microphone recordings. Each language can keep one open file and its captions in memory until you close the file, replace it, or quit Haru. A voice take and any transcript are discarded when you leave the turn. **Settings** can export or restore an unencrypted JSON backup. It includes saved phrases, practice results, and clip timings and fingerprints. It excludes the original media files and unsaved captions. Keep backups private.
 
 The lesson path, native recordings, street videos, and guides work offline. Update checks, maps, official clips, and external references use the internet. Opening a map sends the selected place name to Google Maps. Opening Spotify sends the artist and song title for a search.
+
+To ask a teacher about a line, open **Features & help → Save course worksheet**. This exports the selected course’s built-in material and space for comments. Your answers, personal notes, files, and progress stay out of the worksheet.
 
 See **Settings** and **Sources and credits** for searchable media credits and the [third-party notices](THIRD_PARTY.md) for licenses.
 
