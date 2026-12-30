@@ -4,7 +4,7 @@
   "name": "Haru",
   "type": "app",
   "author": "Hunter",
-  "description": "Learn Hangul through everyday Korean, songs and scenes, and explore Korea and Japan.",
+  "description": "Learn Hangul in 128 lessons, speak Korean offline, study songs and scenes, and explore Korea and Japan.",
   "asset": "_x64-setup.exe",
   "installArgs": [
     "/S"
