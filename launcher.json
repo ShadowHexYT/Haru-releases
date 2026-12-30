@@ -4,7 +4,7 @@
   "name": "Haru",
   "type": "app",
   "author": "Hunter",
-  "description": "Learn Korean and Japanese in 256 lessons. Practice with favorite songs, speak offline, and explore both countries.",
+  "description": "Study Korean and Japanese in light or dark mode. Build sentences, practice with songs, speak offline, and explore both countries.",
   "asset": "_x64-setup.exe",
   "installArgs": [
     "/S"
