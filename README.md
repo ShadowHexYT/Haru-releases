@@ -6,7 +6,9 @@ Haru teaches **Korean and Japanese** on Windows. Start with 아이 (child) or �
 
 Get Haru from **Apps** in FrozenKingdom, or download the Windows x64 installer from the [latest release](https://github.com/ShadowHexYT/Haru-releases/releases/latest). Choose the file ending in `_x64-setup.exe`. Haru uses Microsoft Edge WebView2. The installer can download the runtime if it is missing.
 
-Already have Haru? Go to **Settings → About Haru → Check for updates**. The app also checks for signed updates at startup and once an hour. Updating from 0.1.0 or 0.2.0 keeps your lessons, cards, notes, and review dates. Existing profiles open in Korean. Choose Japanese beside Haru to begin the second course.
+Already have Haru? Go to **Settings → About Haru → Check for updates**. The app also checks for signed updates at startup and once an hour. Updating keeps your study history, cards, notes, and review dates. You can finish a chapter check that you started in 0.3.0 in its original format.
+
+Choose **Dark** or **Light** in **Settings → Appearance → Theme**. Haru uses that choice everywhere in both languages, including the lesson desk and Explore. New profiles and profiles that used the old Signature theme open in Dark. Existing Dark and Light choices carry over.
 
 ## A first session
 
@@ -17,6 +19,14 @@ Already have Haru? Go to **Settings → About Haru → Check for updates**. The 
 5. Open **Review**. A finished lesson adds four examples. Choose **Again** to revisit a card in five minutes. Each course keeps its own cards, bookmarks, and check scores. Your daily goal and streak count both languages.
 
 Use **Ctrl+K** to find places, songs, lessons, and phrases. Searching for ㅍㅅㅂ finds 피시방. In Japanese, try かめら to find カメラ. **Alt+Left** goes back. **Features & help** has a checklist and a tour you can replay.
+
+## Check what you remember
+
+A new chapter check starts with two builds. Try **Type instead** before looking at the tiles if you want to practice writing from memory. Six multiple-choice questions follow. You get two questions from each lesson. The score counts the answers you got on the first try without hints. After a miss or an answer reveal, finish the question and try it again at the end. When a missed question points to a single card already in your deck, Haru brings it back for review within five minutes.
+
+A build checks one model sentence. Another translation can be good Japanese or Korean even if it uses different words. Early Japanese writing lessons ask for a specific script. Later lessons accept the kanji, the kana reading, or a combination of the two at the taught word boundaries. Put quotation marks around the speaker’s words in direct-quote exercises. You can use straight double quotes.
+
+Try applying a pattern to a new situation. Order two drinks instead of one, change the meeting time, or tell the other person where to get off the train. The next day, try the same idea in **Review → Recall the phrase** before playing the model.
 
 ## Learn through a song
 
@@ -47,7 +57,7 @@ Each song identifies the recording language. Some songs have versions in both la
 
 Press **Speak** to use the microphone. A pause ends your take unless you switch that off in **Settings → Speaking practice**. You can stop manually or cancel. Takes last up to 20 seconds. Use **Play mine** to compare, try again, or send the line to **Speaking review**. You can also choose **I said it without recording**.
 
-Haru includes the multilingual Whisper small model, about 181 MiB. Recognition runs on the CPU and needs AVX2, FMA, and F16C. It compares transcribed words with the example and gives a spelling hint when they differ. It can miss short sounds, names, or another valid reply. It does not grade accents. You decide when to move on. Reading, listening, and playback remain available if transcription is unavailable.
+Haru includes the multilingual Whisper small model, about 181 MiB. Recognition runs on the CPU and needs AVX2, FMA, and F16C. It compares transcribed words with the example and gives a spelling hint when they differ. It can miss short sounds, names, or another valid reply. A match only tells you that the recognizer returned the expected words. Use **Play mine** to judge vowel length, pauses, pitch, and rhythm. You can confirm a valid reply with **I checked it myself**. Reading, listening, and playback remain available if transcription is unavailable.
 
 ## Bring a song or clip
 
@@ -64,3 +74,7 @@ Progress, notes, and cards are stored locally for your Windows account. Haru doe
 The lesson path, native recordings, street videos, and guides work offline. Update checks, maps, official clips, and external references use the internet. Opening a map sends the selected place name to Google Maps. Opening Spotify sends the artist and song title for a search.
 
 See **Settings** and **Sources and credits** for searchable media credits and the [third-party notices](THIRD_PARTY.md) for licenses.
+
+## Language references
+
+Listen for how the final consonant of 국 changes before 물 in 국물. The [National Institute of Korean Language](https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=&pageIndex=1&qna_seq=313220) explains why it sounds like 궁물. Compare きって with ざっし in the [Tokyo University of Foreign Studies guide to small っ](https://www.coelang.tufs.ac.jp/mt/ja/pmod/practical/02-01-01.php). For examples of invitations with ませんか, see the [Japan Foundation’s Irodori lesson](https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L12.pdf#page=20).
