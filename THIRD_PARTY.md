@@ -2,7 +2,7 @@
 
 Haru uses the following media from Wikimedia Commons. The title of each item links to its source, including its revision history and any additional credit details. The credits are also available offline in Haru under Settings and Sources and credits. The people and institutions credited here do not endorse Haru.
 
-Photographs are supplied as JPEG and PNG thumbnails. Haru fits and crops them to the visible image area. The human recordings are supplied in Ogg or WAV containers. Haru can adjust playback speed. Each media item and any cropped or converted version retain the listed license. Haru's original practice text is displayed separately.
+Photographs are supplied as JPEG and PNG thumbnails. Haru fits and crops them to the visible image area. The human recordings are supplied in Ogg or WAV containers. Haru can adjust playback speed. The four individual Mandarin tone replays are WAV excerpts of the credited [mā, má, mǎ, mà recording](https://commons.wikimedia.org/wiki/File:Zh-pinyin_tones_with_ma.ogg), cut at the pauses. Each media item and any cropped or converted version retain the listed license. Haru's original practice text is displayed separately.
 
 ## Street video excerpts and poster frames
 
@@ -165,7 +165,7 @@ For more information, please refer to <https://unlicense.org>
 | [읽다](<https://commons.wikimedia.org/wiki/File:Ko-%EC%9D%BD%EB%8B%A4.ogg>) | HappyMidnight | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
 | [학교](<https://commons.wikimedia.org/wiki/File:Ko-%ED%95%99%EA%B5%90.ogg>) | HappyMidnight | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
 
-## Mandarin, Hokkien, and Vietnamese recordings
+## Japanese, Mandarin, Hokkien, and Vietnamese recordings
 
 | Work and source | Creator | License |
 |---|---|---|
@@ -186,6 +186,18 @@ For more information, please refer to <https://unlicense.org>
 | [LL-Q9199 (vie)-Penn Zero MSSJ-phở.wav](<https://commons.wikimedia.org/wiki/File:LL-Q9199_(vie)-Penn_Zero_MSSJ-ph%E1%BB%9F.wav>) | Speaker: Penn Zero MSSJ Recorder: Penn Zero MSSJ | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
 | [LL-Q9199 (vie)-Jessica Nguyen (Pamputt)-bánh mì.wav](<https://commons.wikimedia.org/wiki/File:LL-Q9199_(vie)-Jessica_Nguyen_(Pamputt)-b%C3%A1nh_m%C3%AC.wav>) | Speaker: Jessica Nguyen Recorder: Pamputt | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
 | [LL-Q9199 (vie)-NT Nguyen (Nghiant1993)-cà phê.wav](<https://commons.wikimedia.org/wiki/File:LL-Q9199_(vie)-NT_Nguyen_(Nghiant1993)-c%C3%A0_ph%C3%AA.wav>) | Speaker: NT Nguyen Recorder: Nghiant1993 | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| [Ja-konnichiwa.ogg](<https://commons.wikimedia.org/wiki/File:Ja-konnichiwa.ogg>) | Spesco | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
+| [Ja-inu.ogg](<https://commons.wikimedia.org/wiki/File:Ja-inu-anglonative.oga>) | FreeMediaKid! | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| [Ja-neko.ogg](<https://commons.wikimedia.org/wiki/File:Ja-neko-anglonative.oga>) | FreeMediaKid! | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| [Ja-sore.ogg](<https://commons.wikimedia.org/wiki/File:Ja-sore.ogg>) | FreeMediaKid! | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| [Ja-sushi.ogg](<https://commons.wikimedia.org/wiki/File:Ja-sushi.ogg>) | Tofugu and WaniKani | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
+| [LL-Q36495 (nan)-Akamycoco-hî.wav](<https://commons.wikimedia.org/wiki/File:LL-Q36495_(nan)-Akamycoco-h%C3%AE.wav>) | Speaker: Akamycoco Recorder: Akamycoco | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| [LL-Q36495 (nan)-Akamycoco-hî-oân.wav](<https://commons.wikimedia.org/wiki/File:LL-Q36495_(nan)-Akamycoco-h%C3%AE-o%C3%A2n.wav>) | Speaker: Akamycoco Recorder: Akamycoco | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| [LL-Q36495 (nan)-Akamycoco-bí.wav](<https://commons.wikimedia.org/wiki/File:LL-Q36495_(nan)-Akamycoco-b%C3%AD.wav>) | Speaker: Akamycoco Recorder: Akamycoco | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| [LL-Q36495 (nan)-Akamycoco-i-seng.wav](<https://commons.wikimedia.org/wiki/File:LL-Q36495_(nan)-Akamycoco-i-seng.wav>) | Speaker: Akamycoco Recorder: Akamycoco | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| [LL-Q36495 (nan)-簡單先生-biō.wav](<https://commons.wikimedia.org/wiki/File:LL-Q36495_(nan)-%E7%B0%A1%E5%96%AE%E5%85%88%E7%94%9F-bi%C5%8D.wav>) | Speaker: 簡單先生 Recorder: 簡單先生 | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| [LL-Q36495 (nan)-Akamycoco-bûn-tàn.wav](<https://commons.wikimedia.org/wiki/File:LL-Q36495_(nan)-Akamycoco-b%C3%BBn-t%C3%A0n.wav>) | Speaker: Akamycoco Recorder: Akamycoco | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| [LL-Q36495 (nan)-Akamycoco-keng-chio.wav](<https://commons.wikimedia.org/wiki/File:LL-Q36495_(nan)-Akamycoco-keng-chio.wav>) | Speaker: Akamycoco Recorder: Akamycoco | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
 
 ## Photos
 
