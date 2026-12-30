@@ -122,6 +122,50 @@ OTHER DEALINGS IN THE SOFTWARE.
 For more information, please refer to <https://unlicense.org>
 ```
 
+## Local conversation and voices for new sentences
+
+Open topics use [Qwen3 4B Instruct 2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) and the [Unsloth Q4_K_M conversion](https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/blob/a06e946bb6b655725eafa393f4a9745d460374c9/Qwen3-4B-Instruct-2507-Q4_K_M.gguf). The optional model is downloaded from Hugging Face on request and runs on your PC. The CPU helper includes [llama.cpp](https://github.com/ggml-org/llama.cpp). Its license is also installed in `resources/TUTOR_LICENSES.txt`.
+
+```text
+Haru offline conversation helper
+
+llama.cpp v1.2.0 and its bundled ggml CPU backend
+https://github.com/ggml-org/llama.cpp/tree/7b923e60af99239b876f33c192b736623ab573cf
+
+The CPU backend includes YaRN rotary embedding code and llamafile matrix
+multiplication kernels. The following MIT terms apply to these components.
+
+MIT License
+
+Copyright (c) 2023-2026 The ggml authors
+Copyright (c) 2023 Jeffrey Quesnelle and Bowen Peng
+Copyright 2024 Mozilla Foundation
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+New sentences use optional downloads of the same three voice models listed under Computer-generated lesson audio. Each model retains its own license. Review the [Supertonic 3 use terms](https://huggingface.co/Supertone/supertonic-3/blob/3cadd1ee6394adea1bd021217a0e650ede09a323/LICENSE) before downloading that voice. The voice models and Qwen weights are separate from the Windows installer.
+
+The speech helper uses [ONNX Runtime](https://github.com/microsoft/onnxruntime), [JSON for Modern C++](https://github.com/nlohmann/json), and code adapted from [Supertonic Python](https://github.com/supertone-inc/supertonic-py). Japanese readings use [Vibrato](https://github.com/daac-tools/vibrato) and its [NAIST Japanese Dictionary](https://github.com/daac-tools/vibrato/releases/tag/v0.5.0). The Mandarin dictionary combines course readings with data from [pypinyin](https://github.com/mozillazg/python-pinyin). The installed `resources/synthesis` folder contains the software and dictionary credits and license texts, including the ONNX Runtime third-party notices.
+
+The speech helper includes unmodified [Microsoft Visual C++ runtime libraries](https://learn.microsoft.com/en-us/visualstudio/releases/2026/redistribution#visual-c-runtime-files) from Visual Studio’s x64 Redistributable folder. Haru updates these app-local files with the rest of the program.
+
 ## Korean pronunciation recordings
 
 | Work and source | Creator | License |
