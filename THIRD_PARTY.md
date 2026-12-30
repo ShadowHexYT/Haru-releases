@@ -12,11 +12,101 @@ Photographs are supplied as JPEG thumbnails. Haru fits and crops them to the vis
 
 ## Language and travel references
 
-Course references include the National Institute of Korean Language’s [introduction to Hangul](https://korean.go.kr/eng_hangeul/principle/001.html), [standard pronunciation rules](https://korean.go.kr/kornorms/m/m_regltn.do?regltn_code=0002), and [Korean–English Learners’ Dictionary](https://krdict.korean.go.kr/eng). Every field guide has its own publisher link. Song titles and drama names identify the subjects of exercises. Official videos remain on the publishers' channels.
+Course references include the National Institute of Korean Language’s [introduction to Hangul](https://korean.go.kr/eng_hangeul/principle/001.html), [standard pronunciation rules](https://www.korean.go.kr/kornorms/regltn/regltnView.do?regltn_code=0002), and [Korean–English Learners’ Dictionary](https://krdict.korean.go.kr/eng). For extra practice, see How to Study Korean on [numbers and counters](https://www.howtostudykorean.com/unit1/unit-1-lessons-9-16/unit-1-lesson-10/), [reported speech](https://www.howtostudykorean.com/unit-3-intermediate-korean-grammar/unit-3-lessons-51-58/lesson-52/), and [quoting questions and suggestions](https://www.howtostudykorean.com/unit-3-intermediate-korean-grammar/unit-3-lessons-51-58/lesson-53/). Haru uses original exercises, traditional Korean sayings, and clearly identified practice quotes.
+
+The [UNSW guide to writing Hangul](https://www.unsw.edu.au/content/dam/pdfs/unsw-canberra/research/2022-10-korean-research-initiatives/2022-10-B1Unit02.pdf#page=3) shows one stroke order for each letter. For standard spelling, see the National Institute’s [guide to dates](https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&qna_seq=303543) and [spacing rules](https://www.korean.go.kr/kornorms/regltn/popup/regltnNtfcView.do?ntfc_hist_no=1001&ntfc_no=6&regltn_code=0001).
+
+Every field guide has its own publisher link. Song titles and drama names identify the subjects of exercises. Official videos remain on the publishers' channels.
 
 ## Software
 
 Haru bundles Plus Jakarta Sans, Lora, and Noto Sans KR under the [SIL Open Font License](https://openfontlicense.org/open-font-license-official-text/). It uses [Lucide](https://lucide.dev/license), [React](https://github.com/facebook/react/blob/main/LICENSE), [Zod](https://github.com/colinhacks/zod/blob/main/LICENSE), and [Tauri](https://github.com/tauri-apps/tauri/blob/dev/LICENSE_MIT). Software and font license texts are included in the app bundle.
+
+## Local speech recognition
+
+Haru uses the [OpenAI Whisper](https://github.com/openai/whisper) multilingual small model in [GGML Q5_1 format](https://huggingface.co/ggerganov/whisper.cpp/blob/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-small-q5_1.bin). The installer includes the model, [whisper.cpp](https://github.com/ggml-org/whisper.cpp), and the [whisper-rs](https://crates.io/crates/whisper-rs) bindings. The notices below are also included in the installation under `resources/VOICE_LICENSES.txt`.
+
+```text
+OpenAI Whisper (including the multilingual small model)
+https://github.com/openai/whisper
+
+MIT License
+
+Copyright (c) 2022 OpenAI
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+whisper.cpp and ggml
+https://github.com/ggml-org/whisper.cpp
+
+MIT License
+
+Copyright (c) 2023-2024 The ggml authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+whisper-rs
+https://crates.io/crates/whisper-rs
+
+This is free and unencumbered software released into the public domain.
+
+Anyone is free to copy, modify, publish, use, compile, sell, or
+distribute this software, either in source code form or as a compiled
+binary, for any purpose, commercial or non-commercial, and by any
+means.
+
+In jurisdictions that recognize copyright laws, the author or authors
+of this software dedicate any and all copyright interest in the
+software to the public domain. We make this dedication for the benefit
+of the public at large and to the detriment of our heirs and
+successors. We intend this dedication to be an overt act of
+relinquishment in perpetuity of all present and future rights to this
+software under copyright law.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
+
+For more information, please refer to <https://unlicense.org>
+```
 
 ## Pronunciation recordings
 
