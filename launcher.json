@@ -4,7 +4,7 @@
   "name": "Haru",
   "type": "app",
   "author": "Hunter",
-  "description": "Learn Korean, Japanese, Mandarin, Taiwan Mandarin, and Vietnamese through conversations, songs, and stories. Practice speaking offline.",
+  "description": "Speak Korean, Japanese, Mandarin, Taiwan Mandarin, or Vietnamese in everyday scenes. Try songs, stories, and open conversation on your PC.",
   "asset": "_x64-setup.exe",
   "installArgs": [
     "/S"
