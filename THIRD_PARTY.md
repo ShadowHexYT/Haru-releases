@@ -2,7 +2,7 @@
 
 Haru uses the following media from Wikimedia Commons. The title of each item links to its source, including its revision history and any additional credit details. The credits are also available offline in Haru under Settings and Sources and credits. The people and institutions credited here do not endorse Haru.
 
-Photographs are supplied as JPEG and PNG thumbnails. Haru fits and crops them to the visible image area. Korean recordings are unmodified Ogg files. Haru can adjust playback speed. Each media item and any cropped or converted version retain the listed license. Haru's original practice text is displayed separately.
+Photographs are supplied as JPEG and PNG thumbnails. Haru fits and crops them to the visible image area. The human recordings are supplied in Ogg or WAV containers. Haru can adjust playback speed. Each media item and any cropped or converted version retain the listed license. Haru's original practice text is displayed separately.
 
 ## Street video excerpts and poster frames
 
@@ -18,13 +18,23 @@ The [UNSW guide to writing Hangul](https://www.unsw.edu.au/content/dam/pdfs/unsw
 
 Japanese reading and conversation references include the Japan Foundation’s [Irodori study materials](https://www.irodori.jpf.go.jp/en/resources.html), [kana charts](https://www.irodori.jpf.go.jp/assets/data/Kana_all.pdf), and [Erin’s Challenge](https://www.erin.jpf.go.jp/en/section/basic/), and the University of Texas at Austin’s [counter guide](https://www.laits.utexas.edu/japanese/joshu/counters/counters_english.php). Haru links to the Foundation’s skits and provides its own practice examples.
 
+Mandarin examples draw on the Open University’s [guide to Pinyin and tones](https://www.open.edu/openlearn/mod/oucontent/view.php?id=108532&section=_unit2.3) and Michigan State University’s [Elementary Chinese](https://openbooks.lib.msu.edu/chs101/). Taiwan references include the Ministry of Education’s [Concise Mandarin Chinese Dictionary](https://dict.concised.moe.edu.tw/), [Zhuyin reference](https://language.moe.gov.tw/001/Upload/files/site_content/M0001/juyin/html_ch/), [Taiwanese Taigi dictionary](https://sutian.moe.edu.tw/zh-hant/), and [Tâi-lô notation](https://sutian.moe.edu.tw/zh-hant/piantsip/tailo-phiautsu-suatbing/). Vietnamese resources include Tung Hoang’s [Basic Vietnamese](https://openbooks.lib.msu.edu/vietnamese/) and its [tone guide](https://openbooks.lib.msu.edu/vietnamese/chapter/section-2-tone-and-tone-marks/). Haru includes additional reading links in Sources and credits.
+
 Song exercises use titles, artist names, and original language prompts. Release references include [NMIXX](https://nmixxjapan.com/s/222o/discography/WPCL-13830), [LE SSERAFIM](https://www.le-sserafim.jp/discography/vlbhmq?page=2), [IVE](https://ive-official.jp/mob/news/newsShw.php?aff=ROBO004&cd=OF10222&ima=0509&site=DIVE), [KiiiKiii](https://starship-ent.com/musician/kiiikiii), [MEOVV](https://www.universal-music.co.jp/meovv/news/2025-07-29-3/), [ILLIT](https://illit-official.jp/Discography/d44fadcfc448), [BABYMONSTER](https://yg-babymonster-official.jp/news/release/1050/), and [Hearts2Hearts](https://www.universal-music.co.jp/hearts2hearts/news/2026-03-13/). No music or lyrics are bundled. The group photos are credited below.
 
 Every field guide has its own publisher link. Song titles and drama names identify the subjects of exercises. Official videos remain on the publishers' channels.
 
 ## Software
 
-Haru bundles Plus Jakarta Sans, Lora, Noto Sans KR, and Noto Sans JP under the [SIL Open Font License](https://openfontlicense.org/open-font-license-official-text/). It uses [Lucide](https://lucide.dev/license), [React](https://github.com/facebook/react/blob/main/LICENSE), [Zod](https://github.com/colinhacks/zod/blob/main/LICENSE), and [Tauri](https://github.com/tauri-apps/tauri/blob/dev/LICENSE_MIT). Software and font license texts are included in the app bundle.
+Haru bundles Plus Jakarta Sans, Lora, Noto Sans KR, Noto Sans JP, Noto Sans SC, and Noto Sans TC under the [SIL Open Font License](https://openfontlicense.org/open-font-license-official-text/). It uses [Lucide](https://lucide.dev/license), [React](https://github.com/facebook/react/blob/main/LICENSE), [Zod](https://github.com/colinhacks/zod/blob/main/LICENSE), and [Tauri](https://github.com/tauri-apps/tauri/blob/dev/LICENSE_MIT). [OpenCC-JS](https://github.com/nk2028/opencc-js) and its OpenCC dictionaries handle Chinese script variants for speech comparison. Software and font license texts, including the MIT and Apache 2.0 notices for OpenCC-JS and its dictionaries, are included in the app bundle.
+
+## Computer-generated lesson audio
+
+These are spoken versions of the built-in study material. Haru distributes compressed recordings of the results. The voice generation models are separate from the speech recognizer.
+
+- Korean, Japanese, and Vietnamese use the F1 voice from [Supertonic 3](https://huggingface.co/Supertone/supertonic-3) by Supertone. See the model’s [Open RAIL-M license](https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE).
+- Mainland Mandarin uses [MeloTTS Chinese](https://huggingface.co/myshell-ai/MeloTTS-Chinese) from MyShell, with the [ONNX conversion by csukuangfj](https://huggingface.co/csukuangfj/vits-melo-tts-zh_en).
+- Taiwan Mandarin uses [PrimeTTS v1b](https://huggingface.co/Luigi/PrimeTTS), the 16 kHz Taiwan Mandarin model. Haru uses the Pinyin readings to prepare the Zhuyin inputs. Hokkien playback uses only human recordings listed below.
 
 ## Local speech recognition
 
@@ -112,7 +122,7 @@ OTHER DEALINGS IN THE SOFTWARE.
 For more information, please refer to <https://unlicense.org>
 ```
 
-## Pronunciation recordings
+## Korean pronunciation recordings
 
 | Work and source | Creator | License |
 |---|---|---|
@@ -154,6 +164,28 @@ For more information, please refer to <https://unlicense.org>
 | [이유](<https://commons.wikimedia.org/wiki/File:Ko-%EC%9D%B4%EC%9C%A0.ogg>) | HappyMidnight | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
 | [읽다](<https://commons.wikimedia.org/wiki/File:Ko-%EC%9D%BD%EB%8B%A4.ogg>) | HappyMidnight | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
 | [학교](<https://commons.wikimedia.org/wiki/File:Ko-%ED%95%99%EA%B5%90.ogg>) | HappyMidnight | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
+
+## Mandarin, Hokkien, and Vietnamese recordings
+
+| Work and source | Creator | License |
+|---|---|---|
+| [Zh-pinyin tones with ma.ogg](<https://commons.wikimedia.org/wiki/File:Zh-pinyin_tones_with_ma.ogg>) | Peter Isotalo | [CC BY 3.0](<https://creativecommons.org/licenses/by/3.0>) |
+| [Zh nǐ hǎo.ogg](<https://commons.wikimedia.org/wiki/File:Zh_n%C7%90_h%C7%8Eo.ogg>) | Sjors Provoost | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0>) |
+| [Zh-cmn-你好嗎.opus](<https://commons.wikimedia.org/wiki/File:Zh-cmn-%E4%BD%A0%E5%A5%BD%E5%97%8E.opus>) | Wyang | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0>) |
+| [LL-Q36495 (nan)-Akamycoco-to-siā.wav](<https://commons.wikimedia.org/wiki/File:LL-Q36495_(nan)-Akamycoco-to-si%C4%81.wav>) | Speaker: Akamycoco Recorder: Akamycoco | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
+| [LL-Q36495 (nan)-Akamycoco-tê.wav](<https://commons.wikimedia.org/wiki/File:LL-Q36495_(nan)-Akamycoco-t%C3%AA.wav>) | Speaker: Akamycoco Recorder: Akamycoco | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| [LL-Q36495 (nan)-簡單先生-bah-tsàng.wav](<https://commons.wikimedia.org/wiki/File:LL-Q36495_(nan)-%E7%B0%A1%E5%96%AE%E5%85%88%E7%94%9F-bah-ts%C3%A0ng.wav>) | Speaker: 簡單先生 Recorder: 簡單先生 | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| [Vi ngang tone.ogg](<https://commons.wikimedia.org/wiki/File:Vi_ngang_tone.ogg>) | DHN (attributed by Wikimedia Commons) | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>) |
+| [Vi huyen tone.ogg](<https://commons.wikimedia.org/wiki/File:Vi_huyen_tone.ogg>) | DHN (attributed by Wikimedia Commons) | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>) |
+| [Vi sac tone.ogg](<https://commons.wikimedia.org/wiki/File:Vi_sac_tone.ogg>) | DHN (attributed by Wikimedia Commons) | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>) |
+| [Vi hoi tone.ogg](<https://commons.wikimedia.org/wiki/File:Vi_hoi_tone.ogg>) | DHN (attributed by Wikimedia Commons) | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>) |
+| [Vi nga tone.ogg](<https://commons.wikimedia.org/wiki/File:Vi_nga_tone.ogg>) | DHN (attributed by Wikimedia Commons) | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>) |
+| [Vi nang tone.ogg](<https://commons.wikimedia.org/wiki/File:Vi_nang_tone.ogg>) | DHN (attributed by Wikimedia Commons) | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>) |
+| [LL-Q9199 (vie)-Jessica Nguyen (Pamputt)-cảm ơn.wav](<https://commons.wikimedia.org/wiki/File:LL-Q9199_(vie)-Jessica_Nguyen_(Pamputt)-c%E1%BA%A3m_%C6%A1n.wav>) | Speaker: Jessica Nguyen Recorder: Pamputt | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| [LL-Q9199 (vie)-Jessica Nguyen (Pamputt)-nước.wav](<https://commons.wikimedia.org/wiki/File:LL-Q9199_(vie)-Jessica_Nguyen_(Pamputt)-n%C6%B0%E1%BB%9Bc.wav>) | Speaker: Jessica Nguyen Recorder: Pamputt | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| [LL-Q9199 (vie)-Penn Zero MSSJ-phở.wav](<https://commons.wikimedia.org/wiki/File:LL-Q9199_(vie)-Penn_Zero_MSSJ-ph%E1%BB%9F.wav>) | Speaker: Penn Zero MSSJ Recorder: Penn Zero MSSJ | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| [LL-Q9199 (vie)-Jessica Nguyen (Pamputt)-bánh mì.wav](<https://commons.wikimedia.org/wiki/File:LL-Q9199_(vie)-Jessica_Nguyen_(Pamputt)-b%C3%A1nh_m%C3%AC.wav>) | Speaker: Jessica Nguyen Recorder: Pamputt | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| [LL-Q9199 (vie)-NT Nguyen (Nghiant1993)-cà phê.wav](<https://commons.wikimedia.org/wiki/File:LL-Q9199_(vie)-NT_Nguyen_(Nghiant1993)-c%C3%A0_ph%C3%AA.wav>) | Speaker: NT Nguyen Recorder: Nghiant1993 | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
 
 ## Photos
 
@@ -224,4 +256,28 @@ For more information, please refer to <https://unlicense.org>
 | [Shibuya Crossing at night.jpg](<https://commons.wikimedia.org/wiki/File:Shibuya_Crossing_at_night.jpg>) | Douglas P. Perkins | [CC BY 3.0](<https://creativecommons.org/licenses/by/3.0>) |
 | [Straße in Shimokitazawa in Tokio 01.jpg](<https://commons.wikimedia.org/wiki/File:Stra%C3%9Fe_in_Shimokitazawa_in_Tokio_01.jpg>) | Olaf2 | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
 | [KTX in Seoul.jpg](<https://commons.wikimedia.org/wiki/File:KTX_in_Seoul.jpg>) | Syced | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| [Taipei Skyline 2022.06.29.jpg](<https://commons.wikimedia.org/wiki/File:Taipei_Skyline_2022.06.29.jpg>) | 毛貓大少爺 | [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0>) |
+| [Taiwanese Beef Noodle Soup.jpg](<https://commons.wikimedia.org/wiki/File:Taiwanese_Beef_Noodle_Soup.jpg>) | Jjj84206 | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
+| [East Entrance of Raohe Street Night Market 20060118 night.jpg](<https://commons.wikimedia.org/wiki/File:East_Entrance_of_Raohe_Street_Night_Market_20060118_night.jpg>) | Fauzty | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
+| [從屈臣氏西門門市到錢櫃台北中華新館 20211204.jpg](<https://commons.wikimedia.org/wiki/File:%E5%BE%9E%E5%B1%88%E8%87%A3%E6%B0%8F%E8%A5%BF%E9%96%80%E9%96%80%E5%B8%82%E5%88%B0%E9%8C%A2%E6%AB%83%E5%8F%B0%E5%8C%97%E4%B8%AD%E8%8F%AF%E6%96%B0%E9%A4%A8_20211204.jpg>) | Mrmarkertw | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
+| [Buildings along Dihua Street 07.23 (6).jpg](<https://commons.wikimedia.org/wiki/File:Buildings_along_Dihua_Street_07.23_(6).jpg>) | This Photo was taken by Supanut Arunoprayote . Feel free to use any of my images, but please mention me as the author and may send me a message. (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่ง ข้อความบอกกล่าวด้วย ) Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved. Please if you think that any changes should be required, please inform the author. Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract . | [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0>) |
+| [Huashan 1914, Syntrend and Jinshan e01 20150701.jpg](<https://commons.wikimedia.org/wiki/File:Huashan_1914,_Syntrend_and_Jinshan_e01_20150701.jpg>) | Wpcpey | [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0>) |
+| [(TWN-Taipei City) Taipei Main Station 2026-11-30.jpg](<https://commons.wikimedia.org/wiki/File:(TWN-Taipei_City)_Taipei_Main_Station_2026-11-30.jpg>) | S5A-0043 | [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0>) |
+| [Tamsui River’s mouth during a shower.jpg](<https://commons.wikimedia.org/wiki/File:Tamsui_River%E2%80%99s_mouth_during_a_shower.jpg>) | Artemas Liu from Taipei, Taiwan | [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0>) |
+| [Hanoi skyline with Ba Vi Mountain.jpg](<https://commons.wikimedia.org/wiki/File:Hanoi_skyline_with_Ba_Vi_Mountain.jpg>) | Quangnlnhe182394 | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| [Bowl of Meatball pho.jpg](<https://commons.wikimedia.org/wiki/File:Bowl_of_Meatball_pho.jpg>) | SerraKnightz | [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0>) |
+| [Ben Thanh, Ciudad Ho Chi Minh, Vietnam, 2013-08-14, DD 01.JPG](<https://commons.wikimedia.org/wiki/File:Ben_Thanh,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_01.JPG>) | Diego Delso | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0>) |
+| [Nguyen Hue Street 2020.jpg](<https://commons.wikimedia.org/wiki/File:Nguyen_Hue_Street_2020.jpg>) | Timback | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
+| [2024 Hội An - Japanese Covered Bridge (Chùa Cầu) after renovation - img 11.jpg](<https://commons.wikimedia.org/wiki/File:2024_H%E1%BB%99i_An_-_Japanese_Covered_Bridge_(Ch%C3%B9a_C%E1%BA%A7u)_after_renovation_-_img_11.jpg>) | Chainwit. | [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0>) |
+| [Thap Rua.jpg](<https://commons.wikimedia.org/wiki/File:Thap_Rua.jpg>) | Cyril Doussin from London, United Kingdom | [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0>) |
+| [Ga Hà Nội - NKS.jpg](<https://commons.wikimedia.org/wiki/File:Ga_H%C3%A0_N%E1%BB%99i_-_NKS.jpg>) | NKSTTSSHNVN | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
+| [Dragon Bridge, Da Nang during day - 20230819 (cropped).jpg](<https://commons.wikimedia.org/wiki/File:Dragon_Bridge,_Da_Nang_during_day_-_20230819_(cropped).jpg>) | Somerset999 | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
 | [전주한옥마을 풍경.jpeg](<https://commons.wikimedia.org/wiki/File:%EC%A0%84%EC%A3%BC%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_%ED%92%8D%EA%B2%BD.jpeg>) | Songk1122 | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0>) |
+| [Shanghai skyline from the bund.jpg](<https://commons.wikimedia.org/wiki/File:Shanghai_skyline_from_the_bund.jpg>) | https://www.pxfuel.com/en/free-photo-ovozr | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| [Sheng Jian Bao on a pan.jpg](<https://commons.wikimedia.org/wiki/File:Sheng_Jian_Bao_on_a_pan.jpg>) | Brian Harrington Spier | [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0>) |
+| [Shanghai - Yu Garden - 0035.jpg](<https://commons.wikimedia.org/wiki/File:Shanghai_-_Yu_Garden_-_0035.jpg>) | Stefan Fussan | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0>) |
+| [East Nanjing Road 2020 (50361842166).jpg](<https://commons.wikimedia.org/wiki/File:East_Nanjing_Road_2020_(50361842166).jpg>) | Melvin Loi | [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0>) |
+| [Temple of Heaven 20160323 01.jpg](<https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_20160323_01.jpg>) | Shujianyang | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
+| [Beihai Park 65414.jpg](<https://commons.wikimedia.org/wiki/File:Beihai_Park_65414.jpg>) | xiquinhosilva | [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0>) |
+| [01 008 and 01 029 at Yangzha Middle School (20211027082800).jpg](<https://commons.wikimedia.org/wiki/File:01_008_and_01_029_at_Yangzha_Middle_School_(20211027082800).jpg>) | N509FZ | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
+| [Suzhou Creek from Waibaidu Bridge, Shanghai.jpg](<https://commons.wikimedia.org/wiki/File:Suzhou_Creek_from_Waibaidu_Bridge,_Shanghai.jpg>) | Daniel Case | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0>) |
